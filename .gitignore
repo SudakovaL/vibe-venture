@@ -1,0 +1,38 @@
+# зависимости
+/node_modules
+/.pnp
+.pnp.js
+
+# сборки и кэш Next.js
+/.next/
+/out/
+/build
+/dist
+
+# тестовое покрытие
+/coverage
+
+# логи
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# переменные окружения
+.env
+.env*.local
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts
+
+# ОС / редакторы
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea
+
+# база данных и выгрузки (создаются приложением/скриптом)
+/database.db
+/exports/
